@@ -44,6 +44,9 @@ class Checkout:
             total = item["price"] * item["quantity"]
             print(f"{name}: {item['quantity']} x ${item['price']:.2f} = ${total:.2f}")
 
+    #method to include discounts. predertine discounts for certain products (Example Aplles 50 % off)jhgjh
+    
+
     #method view total price of items in cart then empty the cart
     #calculate total price based off of quatanty
     def checkout(self):
